@@ -34,7 +34,7 @@ R2.261 and the inner curve has radius R2.113, so the wall is 0.148 thick.
 Close the profile at the rim and at the base so it forms one closed region.
 <img width="620" height="150" alt="image" src="https://github.com/user-attachments/assets/7b0deca7-d74e-4df3-88f0-2a41e940fc9b" />
 
-<img width="1268" height="773" alt="WhatsApp Image 2026-11-30 at 6 20 01 PM" src="https://github.com/user-attachments/assets/b4c56748-f9b7-489f-941a-a4f04757bff0" />
+
 4. Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 Open the Modify dropdown to clean up the drawing:----
 Trim (T) removes extra line segments and overlapping parts where the arcs and lines cross.
